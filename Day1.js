@@ -1,7 +1,6 @@
 // 1.Reverse a string without using reverse().
 // Input: "hello"
 // Output: "olleh"
-
 let str = "hello";
 let reversedStr="";
 for(let i=str.length-1;i>=0;i--){
@@ -12,7 +11,6 @@ console.log(reversedStr)
 // 2. Find Largest Number in Array
 // // Input: [10, 50, 20, 80, 30]
 // // Output: 80
-
 let Number=[10, 50, 20, 80, 30]
 let max = Number[0]
 for(i=0;i<=Number.length;i++){
@@ -25,7 +23,6 @@ console.log(max)
 // 3. Count Vowels
 // // Input: "javascript"
 // // Output: 3
-
 let str1 = "javascript"
 let vowels = 0
 for(let i=0;i<=str1.length;i++){
@@ -38,13 +35,10 @@ console.log(vowels)
 // 4. Remove Duplicates (Without Set)
 // // Input: [1,2,2,3,4,4,5]
 // // Output: [1,2,3,4,5]
-
 let dublicatesArr = [1, 2, 2, 3, 4, 4, 5];
 let filteredArr = [];
-
 for (let i = 0; i < dublicatesArr.length; i++) {
     let found = false;
-
     for (let j = 0; j < filteredArr.length; j++) {
         if (dublicatesArr[i] == filteredArr[j]) {
             found = true;
@@ -56,14 +50,12 @@ for (let i = 0; i < dublicatesArr.length; i++) {
         filteredArr[filteredArr.length] = dublicatesArr[i];
     }
 }
-
 console.log(filteredArr);
 
 // 5.Find the second largest number in an array.
 // Input: [10, 20, 50, 80, 30]
 // Output: 50
 let Number1 = [10, 20, 50, 80, 30];
-
 let largest = Number1[0];
 let secondLargest = Number1[0];
 for (let i = 0; i < Number1.length; i++) {
@@ -79,7 +71,6 @@ console.log(secondLargest);
 // 6. Check whether a string is a palindrome.
 // Input: "madam"
 // Output: true
-
 let str2 = "madam"
 let reversedStr1 = "";
 for(let i=str2.length - 1;i>=0;i--){
@@ -136,7 +127,7 @@ for (let i = 0; i < Number2.length - 1; i++) {
 // Output: [3,4]
 let arr1 = [1,2,3,4]
 let arr2 = [3,4,5,6]
-let common = []
+let common = [] 
 for(let i=0;i<arr1.length;i++){
     for(let j=0;j<arr2.length;j++){
         if(arr1[i] == arr2[j]){
